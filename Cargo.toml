@@ -1,0 +1,24 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-metrics-ga4"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Google Analytics 4 Data API client for Laravel for Rust, service account stored in the database"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-metrics-ga4"
+keywords = ["laravel", "ga4", "google-analytics", "analytics", "settings"]
+
+[lib]
+name = "laravel_rust_metrics_ga4"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+jeffersongoncalves-laravel-rust-settings = { version = "0.1.1", git = "https://github.com/jeffersongoncalves/laravel-rust-settings" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ring = "0.17"
+base64 = "0.22"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
