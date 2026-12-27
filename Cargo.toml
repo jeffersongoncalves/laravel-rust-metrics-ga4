@@ -12,7 +12,7 @@ keywords = ["laravel", "ga4", "google-analytics", "analytics", "settings"]
 name = "laravel_rust_metrics_ga4"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 jeffersongoncalves-laravel-rust-settings = { version = "0.1.1", git = "https://github.com/jeffersongoncalves/laravel-rust-settings" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
@@ -20,5 +20,5 @@ ring = "0.17"
 base64 = "0.23"
 
 [dev-dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
