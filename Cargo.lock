@@ -1356,7 +1356,7 @@ dependencies = [
 [[package]]
 name = "jeffersongoncalves-laravel-rust-settings"
 version = "0.1.1"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-settings#cd74e2c6a90786525a9436cc904fd3b0709c3156"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-settings#c4ae22a20895789673d69d82fb02fe150359b2bc"
 dependencies = [
  "laravel-rust",
  "serde",
